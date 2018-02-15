@@ -1,1 +1,1 @@
-Recurso Trello <link>
+Carpeta compartida del Drive [aquí](https://drive.google.com/drive/folders/13Z_id_KaTm2_lStxz7hQmHSS1OJJ1ew8?usp=sharing)
